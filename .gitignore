@@ -17,3 +17,6 @@ test_runner
 main
 solution
 c/vendor/
+
+# rust
+target/
